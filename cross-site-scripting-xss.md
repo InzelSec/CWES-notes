@@ -1,5 +1,59 @@
 # Cross-Site Scripting (XSS)
 
+
+
+Reflected XSS
+
+Treina achar o contexto onde o input reflete e escapar dele.
+
+• Reflected XSS into HTML context with nothing encoded (A) — baseline
+• Reflected XSS into attribute with angle brackets HTML-encoded (P)
+• Reflected XSS into a JavaScript string with angle brackets HTML encoded (P)
+• Reflected XSS into HTML context with most tags and attributes blocked (P)
+• Reflected XSS into HTML context with all tags blocked except custom ones (P)
+• Reflected XSS with some SVG markup allowed (P)
+• Reflected XSS in canonical link tag (P)
+• Reflected XSS into a JavaScript string with single quote and backslash escaped (P)
+• Reflected XSS in a JavaScript URL with some characters blocked (P)
+• Reflected XSS with event handlers and href attributes blocked (P)
+• Reflected XSS protected by CSP, with CSP bypass (E) — opcional
+• Reflected XSS with AngularJS sandbox escape without strings (E) — opcional
+
+Stored XSS
+
+Mesma lógica, mas o payload fica salvo e dispara em quem visita.
+
+• Stored XSS into HTML context with nothing encoded (A) — baseline
+• Stored XSS into anchor href attribute with double quotes HTML-encoded (P)
+• Stored XSS into onclick event with angle brackets, double quotes HTML-encoded, single quotes and backslash escaped (P)
+
+DOM-based XSS
+
+Raciocínio source -> sink no JavaScript do cliente.
+
+• DOM XSS in document.write sink using source location.search (A)
+• DOM XSS in innerHTML sink using source location.search (A)
+• DOM XSS in jQuery anchor href attribute sink using location.search source (A)
+• DOM XSS in jQuery selector sink using a hashchange event (P)
+• DOM XSS in document.write sink using source location.search inside a select element (P)
+• DOM XSS in AngularJS expression with angle brackets and double quotes HTML-encoded (P)
+• Reflected DOM XSS (P) — o do eval/JSON (\"-alert(1)}//), que você já fez
+• Stored DOM XSS (P)
+
+Exploração / impacto (prioridade pro CWES)
+
+Não é um "tipo", mas é o que o exame cobra de verdade. Faz com o exploit server.
+
+• Exploiting cross-site scripting to steal cookies (P) — session hijacking
+• Exploiting cross-site scripting to capture passwords (P) — phishing
+• Exploiting XSS to perform CSRF (P) — chaining
+
+
+
+
+
+
+
 **Finding HIDDEN PARAMETERS:**
 
 **`arjun -u http://marketing.nahamstore.com`**
