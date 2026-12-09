@@ -1,6 +1,6 @@
 # Cross-Site Scripting (XSS)
 
-Reflected XSS
+### Reflected XSS
 
 •Reflected XSS into HTML context with nothing encoded (A) — baseline
 
@@ -26,7 +26,7 @@ Reflected XSS
 
 •Reflected XSS with AngularJS sandbox escape without strings (E) — opcional
 
-Stored XSS
+### Stored XSS
 
 •Stored XSS into HTML context with nothing encoded (A) — baseline
 
@@ -34,7 +34,7 @@ Stored XSS
 
 •Stored XSS into onclick event with angle brackets, double quotes HTML-encoded, single quotes and backslash escaped (P)
 
-DOM-based XSS
+### DOM-based XSS
 
 •DOM XSS in document.write sink using source location.search (A)
 
@@ -52,7 +52,7 @@ DOM-based XSS
 
 •Stored DOM XSS (P)
 
-Exploração / impacto (prioridade pro CWES)
+### Extras
 
 •Exploiting cross-site scripting to steal cookies (P) — session hijacking
 
