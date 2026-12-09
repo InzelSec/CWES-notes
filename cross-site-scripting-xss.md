@@ -60,7 +60,7 @@
 
 •Exploiting XSS to perform CSRF (P) — chaining
 
-
+---
 
 **Finding HIDDEN PARAMETERS:**
 
