@@ -33,14 +33,6 @@ https://github.com/InzelSec/estudos/blob/main/XSS-Cheatsheet-Final.md
 
 •Reflected XSS with AngularJS sandbox escape without strings (E) — opcional
 
-### Stored XSS
-
-•Stored XSS into HTML context with nothing encoded (A) — baseline
-
-•Stored XSS into anchor href attribute with double quotes HTML-encoded (P)
-
-•Stored XSS into onclick event with angle brackets, double quotes HTML-encoded, single quotes and backslash escaped (P)
-
 ### DOM-based XSS
 
 •DOM XSS in document.write sink using source location.search (A)
