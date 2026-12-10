@@ -1,6 +1,7 @@
 # Extra Notes from revisiting the Module:
 * Use alert with windows.origin instead of a random value, because then we know if it is really being executed on the specific page
 * Use print() instead of alert
+* 'plaintext' as payload (ver sobre)
 
 # Cross-Site Scripting (XSS)
 
